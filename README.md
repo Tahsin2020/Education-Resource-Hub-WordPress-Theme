@@ -2,6 +2,8 @@
 
 <img width="1918" height="900" alt="image" src="https://github.com/user-attachments/assets/a3aad094-ddd0-44bb-934a-ac9805f75903" />
 
+
+
 A custom WordPress theme developed to demonstrate my understanding of PHP, WordPress theme development, and MySQL. The project uses custom PHP templates, custom post types, and taxonomies to organize educational programs and news content. It also includes Gutenberg compatibility, responsive front-end styling, and accessibility-focused features.
 
 > This project is not affiliated with or endorsed by UBC and does not use UBC's official branding.

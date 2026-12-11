@@ -1,0 +1,13 @@
+/*
+Theme Name: Education Resource Hub
+Theme URI: https://example.com/education-resource-hub
+Author: Your Name
+Description: A custom, responsive WordPress theme for a university faculty website. Built as a portfolio project to demonstrate PHP templating, custom post types, Gutenberg support, responsive design, and accessibility-conscious development.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 8.0
+Text Domain: education-resource-hub
+*/
+
+/* Main styles are loaded from assets/css/main.css. */
